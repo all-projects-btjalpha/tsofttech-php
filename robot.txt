@@ -1,0 +1,14 @@
+# robots.txt 
+
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /Demo-page-1
+Disallow: /Demo-page-2
+Disallow: /Demo-page-3
+Disallow: /Demo-page-4
+Disallow: /Demo-page-5
+Disallow: /Demo-page-6 
+
+# Allow search engines to crawl everything else
+Allow: /

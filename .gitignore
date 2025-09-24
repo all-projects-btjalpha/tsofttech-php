@@ -1,0 +1,46 @@
+# Composer dependencies
+/vendor/
+
+# Laravel / Symfony / CakePHP cache & logs
+/storage/
+bootstrap/cache/
+var/
+tmp/
+logs/
+
+# Environment files
+.env
+.env.*.local
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHPUnit
+.phpunit.result.cache
+
+# Cache
+.cache/
+.php-cs-fixer.cache
+
+# Node dependencies (agar frontend code bhi ho)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+/public/build/
+/public/storage
+
+# Ignore minified JS and CSS files
+*.min.js
+*.min.css
+
